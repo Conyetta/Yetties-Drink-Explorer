@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore drink recipes, discover favorites, and find something new with Yettie's Drink Explorer.">
+    <title>Yettie's Drink Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>🍹 Yettie's Drink Explorer</h1>
+        <p>Discover delicious drinks and explore new recipes!</p>
+    </header>
+
+    <main>
+
+        <section class="welcome-section">
+            <h2>Welcome to My Drink Collection!</h2>
+            <p>Explore some of my favorite drinks and discover something new.</p>
+        </section>
+
+        <section class="favorites-section">
+            <h2>💜 Yettie's Favorites</h2>
+            <p>Select a favorite drink to view its recipe!</p>
+
+            <div class="favorites-grid" id="favoritesGrid">
+
+                <article class="favorite-card" tabindex="0" role="button"
+                    aria-label="View Sex on the Beach recipe">
+                    <img src="images/Sex on the Beach.JPG" alt="Sex on the Beach cocktail">
+                    <h3>Sex on the Beach</h3>
+                </article>
+
+                <article class="favorite-card" tabindex="0" role="button"
+                    aria-label="View Strawberry Daiquiri recipe">
+                    <img src="images/Strawberry Daiquiri.JPG" alt="Strawberry Daiquiri">
+                    <h3>Strawberry Daiquiri</h3>
+                </article>
+
+                <article class="favorite-card" tabindex="0" role="button"
+                    aria-label="View Appletini recipe">
+                    <img src="images/Appletini.jpeg" alt="Appletini">
+                    <h3>Appletini</h3>
+                </article>
+
+                <article class="favorite-card" tabindex="0" role="button"
+                    aria-label="View Kiss on the Lips recipe">
+                    <img src="images/Kiss on the Lips.jpg" alt="Kiss on the Lips cocktail">
+                    <h3>Kiss on the Lips</h3>
+                </article>
+
+                <article class="favorite-card" tabindex="0" role="button"
+                    aria-label="View Blue Curaçao recipe">
+                    <img src="images/Blue Curaçao.jpg" alt="Blue Curaçao cocktail">
+                    <h3>Blue Curaçao</h3>
+                </article>
+
+                <article class="favorite-card" tabindex="0" role="button"
+                    aria-label="View Jack and Coke recipe">
+                    <img src="images/Jack & Coke.jpg" alt="Jack and Coke">
+                    <h3>Jack &amp; Coke</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="explorer-section">
+            <h2>🍸 Explore More Drinks</h2>
+            <p>Search for a drink or let us surprise you!</p>
+
+            <div class="search-section">
+                <label class="visually-hidden" for="searchInput">Search for a drink</label>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for a drink..."
+                >
+                <button type="button" id="searchButton">🔍 Search</button>
+                <button type="button" id="randomButton">🎲 Random Drink</button>
+            </div>
+
+            <p id="loading" role="status" aria-live="polite" hidden>
+                🍹 Loading drinks...
+            </p>
+
+            <p id="errorMessage" role="alert"></p>
+
+            <section id="drinkContainer" class="drink-grid"
+                aria-label="Drink search results"></section>
+        </section>
+
+        <section id="drinkDetails" class="drink-details" hidden
+            aria-live="polite">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>💜 Yettie's Drink Explorer</p>
+        <p>Powered by TheCocktailDB API</p>
+    </footer>
+
+</body>
+</html>

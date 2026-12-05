@@ -1,0 +1,292 @@
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f5efff, #ead8ff);
+    color: #352044;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #351047, #6b238e, #a45ac2);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.welcome-section,
+.favorites-section,
+.explorer-section,
+.drink-details {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(53, 16, 71, 0.10);
+}
+
+h2 {
+    color: #6b238e;
+    margin-top: 0;
+}
+
+.welcome-section {
+    text-align: center;
+}
+
+/* Favorite Drink Cards */
+.favorites-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 20px;
+}
+
+.favorite-card {
+    background: linear-gradient(135deg, #f5efff, #ead8ff);
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(75, 30, 100, 0.2);
+}
+
+.favorite-card:focus-visible {
+    outline: 3px solid #8c45b5;
+    outline-offset: 4px;
+}
+
+.favorite-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.favorite-card h3 {
+    color: #4d1c65;
+    margin-bottom: 5px;
+}
+
+/* Search Area */
+.search-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.search-section input {
+    flex: 1;
+    min-width: 200px;
+    padding: 13px;
+    border: 2px solid #a45ac2;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+button {
+    background: #6b238e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 18px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #351047;
+    transform: translateY(-2px);
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #a45ac2;
+    outline-offset: 3px;
+}
+
+/* Loading and Error Messages */
+#loading {
+    text-align: center;
+    font-weight: bold;
+    color: #6b238e;
+}
+
+#errorMessage {
+    color: #b42318;
+    font-weight: bold;
+}
+
+/* API Drink Results */
+.drink-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+.drink-card {
+    background: #f5efff;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(53, 16, 71, 0.10);
+    transition: transform 0.3s ease;
+}
+
+.drink-card:hover {
+    transform: translateY(-5px);
+}
+
+.drink-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.drink-card h3 {
+    color: #4d1c65;
+}
+
+.drink-card button {
+    margin-top: 8px;
+}
+
+/* Recipe Details */
+.drink-details {
+    margin-top: 30px;
+}
+
+.drink-details h2 {
+    margin-bottom: 15px;
+}
+
+.recipe-image {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+
+.recipe-info {
+    color: #6b238e;
+    font-weight: bold;
+}
+
+.ingredients-list {
+    padding-left: 25px;
+}
+
+.ingredients-list li {
+    margin-bottom: 6px;
+}
+
+.close-recipe {
+    margin-top: 15px;
+}
+
+/* Accessibility */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #351047, #6b238e);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 750px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .favorites-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .search-section input,
+    .search-section button {
+        width: 100%;
+    }
+
+    .favorite-card img,
+    .drink-card img {
+        height: 170px;
+    }
+}
+
+@media (max-width: 420px) {
+    .favorites-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .welcome-section,
+    .favorites-section,
+    .explorer-section,
+    .drink-details {
+        padding: 18px;
+    }
+}
